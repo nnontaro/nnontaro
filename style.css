@@ -1,0 +1,236 @@
+:root {
+    --primary: #6366f1; 
+    --text-dark: #111827;
+    --text-light: #6b7280;
+    --bg-white: #ffffff;
+    --bg-light: #f9fafb;
+    --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-dark);
+    line-height: 1.6;
+    background-color: var(--bg-white);
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* --- Navbar (สีขาวทึบ) --- */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 1.2rem 0;
+    z-index: 1000;
+    transition: var(--transition);
+    background: #ffffff; 
+    border-bottom: 1px solid #f1f1f1; 
+}
+
+.navbar.scrolled {
+    padding: 0.8rem 0;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: 800;
+    text-decoration: none;
+    color: var(--text-dark);
+    letter-spacing: -1px;
+    text-transform: uppercase;
+}
+
+.logo span { color: var(--primary); }
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2.5rem;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 600;
+    transition: var(--transition);
+    font-size: 0.9rem;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--primary);
+}
+
+/* --- Hero Section (พร้อมรูปพื้นหลัง PORT MED KKU) --- */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    
+    /* ใช้รูปเดิมของคุณ */
+    background: linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)), 
+                url('https://i.postimg.cc/Nf6cgHxZ/PORT-MED-KKU-(phr-sen-thech-n).png');
+                
+    background-size: cover;
+    background-position: center; /* ตรงนี้สำคัญ เดี๋ยวเราจะใช้ JS ปรับค่า Y */
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+.hero-content h1 {
+    font-size: clamp(3rem, 8vw, 5.5rem); /* ปรับขนาดให้ยืดหยุ่นขึ้น */
+    font-weight: 900;
+    color: #111;
+    text-shadow: 0 4px 15px rgba(255,255,255,0.8);
+    letter-spacing: -3px;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+}
+
+/* --- Buttons --- */
+.btn {
+    display: inline-block;
+    padding: 0.9rem 2.2rem;
+    background: var(--text-dark);
+    color: white;
+    text-decoration: none;
+    border-radius: 12px;
+    transition: var(--transition);
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--text-dark);
+    border: 2px solid var(--text-dark);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    background: var(--primary);
+    color: white;
+    box-shadow: 0 10px 25px rgba(99, 102, 241, 0.2);
+}
+
+/* --- Sections --- */
+.section { padding: 120px 0; }
+.bg-light { background-color: var(--bg-light); }
+.section-title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 4rem;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+/* --- About Section --- */
+.about-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+}
+
+.about-img img {
+    width: 100%;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+/* --- Skills --- */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.skill-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.skill-item { margin-bottom: 1.5rem; }
+.skill-item span { display: block; margin-bottom: 0.6rem; font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; }
+.bar { height: 6px; background: #f3f4f6; border-radius: 10px; overflow: hidden; }
+.progress { height: 100%; background: var(--primary); border-radius: 10px; transition: width 1.5s ease-in-out; }
+
+/* --- Portfolio Viewer --- */
+.portfolio-viewer {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* --- Contact & Footer --- */
+.contact-container { max-width: 600px; margin: 0 auto; }
+.contact-form { display: flex; flex-direction: column; gap: 1.2rem; }
+.contact-form input, .contact-form textarea {
+    padding: 1.2rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    font-family: inherit;
+}
+
+.footer { text-align: center; padding: 4rem 2rem; color: var(--text-light); font-size: 0.85rem; border-top: 1px solid #f1f5f9; }
+
+/* --- Animations --- */
+.reveal { opacity: 0; transform: translateY(40px); transition: all 0.8s cubic-bezier(0.2, 1, 0.3, 1); }
+.reveal.active { opacity: 1; transform: translateY(0); }
+
+/* --- Mobile Styling --- */
+.hamburger { display: none; cursor: pointer; flex-direction: column; gap: 6px; }
+.hamburger span { width: 22px; height: 2px; background: var(--text-dark); }
+
+@media (max-width: 768px) {
+    .hamburger { display: flex; }
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        padding: 2rem;
+        gap: 1.5rem;
+        border-bottom: 1px solid #eee;
+    }
+    .nav-links.open { display: flex; }
+    .about-wrapper { grid-template-columns: 1fr; }
+    .portfolio-viewer iframe { height: 450px; }
+    .hero { background-attachment: scroll; } /* ปิด fixed บนมือถือเพื่อลดการกระตุก */
+}

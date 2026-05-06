@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apirak Sannok | Portfolio</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">NNONTARO<span>.</span></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#view-portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content reveal">
+            <h1>Apirak Sannok</h1>
+            <p>Creative Developer & Innovator | @nnontaro</p>
+            <div class="hero-btns">
+                <a href="#view-portfolio" class="btn">View Portfolio</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="about-wrapper reveal">
+                <div class="about-img">
+                    <img src="https://drive.google.com/uc?export=view&id=1E5Yt1EyLF_d7TvGEtZYwyy1MVYWRCdHJ" 
+                         alt="Apirak Sannok">
+                </div>
+                <div class="about-text">
+                    <h2>About Me</h2>
+                    <p>Hi, I'm Apirak, also known as <strong>nnontaro</strong>. I'm a developer focused on building clean, functional, and user-centric digital experiences.</p>
+                    <div class="highlights">
+                        <div class="highlight-item"><strong>Education:</strong> Computer Science & Design</div>
+                        <div class="highlight-item"><strong>Interests:</strong> Minimalist UI, Web Animation</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Digital Portfolio Viewer Section -->
+    <section id="view-portfolio" class="section bg-light">
+        <div class="container reveal">
+            <h2 class="section-title">Digital Portfolio</h2>
+            <div class="portfolio-viewer">
+                <iframe 
+                    src="https://drive.google.com/file/d/1E5Yt1EyLF_d7TvGEtZYwyy1MVYWRCdHJ/preview" 
+                    width="100%" 
+                    height="600px" 
+                    allow="autoplay"
+                    style="border: none;">
+                </iframe>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="https://drive.google.com/file/d/1E5Yt1EyLF_d7TvGEtZYwyy1MVYWRCdHJ/view?usp=sharing" 
+                   target="_blank" 
+                   class="btn">Open in Full Screen</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container reveal">
+            <h2 class="section-title">Technical Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Frontend</h3>
+                    <div class="skill-item"><span>HTML/CSS</span><div class="bar"><div class="progress" style="width: 95%"></div></div></div>
+                    <div class="skill-item"><span>JavaScript</span><div class="bar"><div class="progress" style="width: 90%"></div></div></div>
+                </div>
+                <div class="skill-card">
+                    <h3>Experience</h3>
+                    <div class="skill-item"><span>UI/UX Design</span><div class="bar"><div class="progress" style="width: 85%"></div></div></div>
+                    <div class="skill-item"><span>Web Optimization</span><div class="bar"><div class="progress" style="width: 80%"></div></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-light">
+        <div class="container reveal">
+            <h2 class="section-title">Let's Connect</h2>
+            <div class="contact-container">
+                <form id="contact-form" class="contact-form">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                    <input type="email" id="email" placeholder="Your Email" required>
+                    <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+                <div class="social-links">
+                    <a href="https://github.com/nnontaro/" target="_blank">GitHub</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 Apirak Sannok (nnontaro). All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
